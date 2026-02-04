@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "889779791516",
+    "project_id": "billspot-90218",
+    "storage_bucket": "billspot-90218.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889779791516:android:caf5cef78a9c1d8c1d2f59",
+        "android_client_info": {
+          "package_name": "com.example.playlist_maker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjEgQvyvCWrxcbTOkf2cTWLUE8vk4qf4k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
